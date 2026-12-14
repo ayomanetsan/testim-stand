@@ -22,26 +22,24 @@ button:focus-visible,input:focus-visible{outline:3px solid #8fb3f5;outline-offse
 label{display:block;font-weight:600;margin:14px 0 6px}
 input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:6px;font:inherit}
 
-.auth-footer{margin-top:22px;display:flex;align-items:center;justify-content:space-between}
-.cta--main{background:#0f3d8a;color:#fff;border:0;border-radius:20px;padding:10px 28px;font-weight:600}
-.forgot{color:var(--muted);font-size:.9rem}
+.row-actions{display:flex;gap:10px;justify-content:flex-end;margin-bottom:8px}
+.ghost{background:none;border:1px solid var(--line);border-radius:6px;padding:8px 16px}
+.x9k-primary{background:#1d7a46;color:#fff;border:0;border-radius:6px;padding:8px 18px;font-weight:600}
 </style></head>
 <body>
-<header class="site"><a href="index.html">Лабораторний стенд Testim</a><span class="ver">login v2 — змінено id, class і батьківський контейнер</span></header>
+<header class="site"><a href="index.html">Лабораторний стенд Testim</a><span class="ver">login v3 — змінено також текст і положення кнопки, id відсутній</span></header>
 <main>
 <h1>Вхід до кабінету</h1>
 <div class="panel">
   <form class="login-form">
+    <div class="row-actions">
+      <button type="button" class="ghost">Скасувати</button>
+      <div class="primary-slot"><button type="submit" class="x9k-primary">Продовжити</button></div>
+    </div>
     <label for="f-user">Логін</label>
     <input id="f-user" name="username" autocomplete="username">
     <label for="f-pass">Пароль</label>
     <input id="f-pass" name="password" type="password" autocomplete="current-password">
-    <section class="auth-footer">
-      <span class="cta-wrap">
-        <button type="submit" id="auth-submit-7f3" class="cta cta--main">Увійти</button>
-      </span>
-      <a href="#" class="forgot">Забули пароль?</a>
-    </section>
   </form>
   <div id="result-ok" class="msg ok" role="status"></div>
 <div id="result-err" class="msg err" role="alert"></div>
