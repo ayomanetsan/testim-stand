@@ -1,65 +1,79 @@
-<!doctype html>
-<html lang="uk"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ноутбук Aurora 14</title>
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Товар</title>
 <style>
-:root{--ink:#1d2433;--muted:#5b6475;--line:#d5dae3;--bg:#f6f7f9;--surface:#fff;--brand:#1f5fd1;--brand-ink:#fff;--ok:#1d7a46;--err:#b42318}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.5 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg)}
-header.site{background:var(--surface);border-bottom:1px solid var(--line);padding:14px 24px;display:flex;justify-content:space-between;align-items:center}
-header.site a{color:var(--ink);text-decoration:none;font-weight:600}
-main{max-width:960px;margin:32px auto;padding:0 20px}
-h1{font-size:1.6rem;margin:0 0 16px}
+body{margin:0;font-family:"Segoe UI",system-ui,Arial,sans-serif;background:#f5f6f8;color:#1d2330}
 button{font:inherit;cursor:pointer}
-button:focus-visible,input:focus-visible{outline:3px solid #8fb3f5;outline-offset:2px}
-.msg{margin-top:16px;padding:10px 14px;border-radius:6px;display:none}
+header.site{display:flex;justify-content:space-between;align-items:center;padding:18px 16px;background:#fff;border-bottom:1px solid #e3e6ea}
+header.site .brand{font-weight:600;font-size:19px}
+header.site .ver{font-size:14px;color:#5b6472;max-width:60%}
+main{max-width:980px;padding:40px 12px}
+article.product{display:grid;grid-template-columns:250px 1fr;gap:30px;background:#fff;border:1px solid #e3e6ea;border-radius:12px;padding:30px}
+.ph{display:grid;place-items:center;background:#e9ecf2;border-radius:10px;height:250px;color:#7a8291}
+.purchase-panel h1{margin:8px 0 22px;font-size:32px}
+.price{font-size:28px;font-weight:700;margin:22px 0}
+.cta-row{display:flex;align-items:center;gap:14px}
+.btn-buy{background:#2058d6;color:#fff;border:0;border-radius:6px;padding:10px 22px;font-weight:600}
+.credit-note{font-size:14px;color:#5b6472}
+.cart-row{margin-top:16px}
+.product-cta{background:#0f3d8a;color:#fff;border:0;border-radius:24px;padding:14px 32px;font-weight:600;font-size:18px}
+section.recs h2{font-size:30px;margin:44px 0 22px}
+section.recs ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+section.recs li{background:#fff;border:1px solid #e3e6ea;border-radius:12px;padding:22px 18px}
+section.recs strong{display:block;font-size:19px;margin-bottom:8px}
+.btn-buy--small{margin-top:14px;padding:9px 16px}
+.msg{display:none;margin-top:20px;padding:14px 18px;border-radius:8px}
 .msg.show{display:block}
-.msg.ok{background:#e3f4ea;color:var(--ok)}
-.msg.err{background:#fde8e6;color:var(--err)}
-.ver{font-size:.8rem;color:var(--muted)}
-
-.product{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px;display:grid;grid-template-columns:200px 1fr;gap:24px}
-.ph{background:#e7ebf2;border-radius:8px;aspect-ratio:1;display:grid;place-items:center;color:var(--muted)}
-.price{font-size:1.5rem;font-weight:700;margin:8px 0 16px}
-.recs{margin-top:32px}
-.recs ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
-.recs li{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px}
-.btn-buy{background:var(--brand);color:#fff;border:0;border-radius:6px;padding:10px 22px;font-weight:600}
-.btn-buy--small{padding:6px 14px;font-size:.9rem;margin-top:8px}
-@media(max-width:600px){.product{grid-template-columns:1fr}}
-
-.product-cta{background:#0f3d8a;color:#fff;border:0;border-radius:20px;padding:10px 26px;font-weight:600}
-</style></head>
+.msg.ok{background:#e6f4ea;color:#1d6b3a}
+</style>
+</head>
 <body>
-<header class="site"><a href="index.html">Лабораторний стенд Testim</a><span class="ver">product v2 — текст «Додати до кошика», нові селектори; кнопки «Купити» лишились лише в рекомендаціях</span></header>
+<header class="site">
+  <span class="brand">Лабораторний стенд Testim</span>
+  <span class="ver">product v3 — схожа кнопка «Купити» (кредит) у контейнері головної кнопки; «Додати до кошика» перенесено нижче</span>
+</header>
 <main>
-
-<article class="product">
-  <div class="ph">фото</div>
-  <div class="purchase-panel">
-    <h1>Ноутбук Aurora 14</h1>
-    <p>14", 16 ГБ RAM, 1 ТБ SSD</p>
-    <div class="price">42 999 грн</div>
-    <div class="cta-row"><button id="add-to-cart" class="product-cta" data-product="Ноутбук Aurora 14">Додати до кошика</button></div>
-  </div>
-</article>
-<section class="recs">
-  <h2>Рекомендовані товари</h2>
-  <ul>
-    <li><strong>Чохол Aurora Sleeve</strong><div>1 199 грн</div>
-      <button class="btn-buy btn-buy--small" data-product="Чохол Aurora Sleeve">Купити</button></li>
-    <li><strong>Зарядний пристрій 65 Вт</strong><div>1 499 грн</div>
-      <button class="btn-buy btn-buy--small" data-product="Зарядний пристрій 65 Вт">Купити</button></li>
-  </ul>
-</section>
-<div id="cart-msg" class="msg ok" role="status"></div>
+  <article class="product">
+    <div class="ph">фото</div>
+    <div class="purchase-panel">
+      <h1>Ноутбук Aurora 14</h1>
+      <p>14", 16 ГБ RAM, 1 ТБ SSD</p>
+      <div class="price">42 999 грн</div>
+      <div class="cta-row">
+        <button class="btn-buy btn-buy--credit" data-product="Ноутбук Aurora 14" data-action="credit">Купити</button>
+        <span class="credit-note">у кредит від 1 790 грн/міс</span>
+      </div>
+      <div class="cart-row">
+        <button id="add-to-cart" class="product-cta" data-action="cart" data-item="Ноутбук Aurora 14">Додати до кошика</button>
+      </div>
+    </div>
+  </article>
+  <section class="recs">
+    <h2>Рекомендовані товари</h2>
+    <ul>
+      <li><strong>Чохол Aurora Sleeve</strong><div>1 199 грн</div>
+        <button class="btn-buy btn-buy--small" data-product="Чохол Aurora Sleeve" data-action="cart">Купити</button></li>
+      <li><strong>Зарядний пристрій 65 Вт</strong><div>1 499 грн</div>
+        <button class="btn-buy btn-buy--small" data-product="Зарядний пристрій 65 Вт" data-action="cart">Купити</button></li>
+    </ul>
+  </section>
+  <div id="cart-msg" class="msg ok" role="status"></div>
 </main>
 <script>
-document.querySelectorAll('[data-product]').forEach(function(b){
-  b.addEventListener('click', function(){
-    var m=document.getElementById('cart-msg');
-    m.textContent='У кошику: '+b.getAttribute('data-product'); m.classList.add('show');
+document.querySelectorAll('button[data-action]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var name = b.dataset.product || b.dataset.item;
+    var m = document.getElementById('cart-msg');
+    m.textContent = b.dataset.action === 'credit'
+      ? 'Заявку на кредит оформлено: ' + name
+      : 'У кошику: ' + name;
+    m.classList.add('show');
   });
 });
 </script>
-</body></html>
+</body>
+</html>
