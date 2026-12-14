@@ -27,18 +27,20 @@ button:focus-visible,input:focus-visible{outline:3px solid #8fb3f5;outline-offse
 .btn-buy{background:var(--brand);color:#fff;border:0;border-radius:6px;padding:10px 22px;font-weight:600}
 .btn-buy--small{padding:6px 14px;font-size:.9rem;margin-top:8px}
 @media(max-width:600px){.product{grid-template-columns:1fr}}
+
+.product-cta{background:#0f3d8a;color:#fff;border:0;border-radius:20px;padding:10px 26px;font-weight:600}
 </style></head>
 <body>
-<header class="site"><a href="index.html">Лабораторний стенд Testim</a><span class="ver">product v1 — оригінал</span></header>
+<header class="site"><a href="index.html">Лабораторний стенд Testim</a><span class="ver">product v2 — текст «Додати до кошика», нові селектори; кнопки «Купити» лишились лише в рекомендаціях</span></header>
 <main>
 
 <article class="product">
   <div class="ph">фото</div>
-  <div class="buy-box">
+  <div class="purchase-panel">
     <h1>Ноутбук Aurora 14</h1>
     <p>14", 16 ГБ RAM, 1 ТБ SSD</p>
     <div class="price">42 999 грн</div>
-    <button id="buy-btn" class="btn-buy" data-product="Ноутбук Aurora 14">Купити</button>
+    <div class="cta-row"><button id="add-to-cart" class="product-cta" data-product="Ноутбук Aurora 14">Додати до кошика</button></div>
   </div>
 </article>
 <section class="recs">
